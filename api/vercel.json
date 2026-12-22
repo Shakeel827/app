@@ -9,7 +9,7 @@
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "api/jobs.py"
+      "dest": "api/main.py"
     }
   ]
 }
